@@ -1,0 +1,3 @@
+## A importância do desenvolvimento do projeto para a sociedade!!
+
+O desenvolvimento de tal projeto visa basicamente maximizar de forma acessível e eficiente a interação entre um turista (viajante à trabalho ou à lazer) com o espaço físico em que se encontra. Tal projeto busca também auxiliar o usuário na localização de determinados pontos de interesse , ou até mesmo pontos turísticos, sejam eles naturais ou históricos.
